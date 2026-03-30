@@ -25,3 +25,9 @@ dist-ssr
 
 # Environment
 .env
+
+# Temp files
+tmpclaude-*
+
+# Temp files
+tmpclaude-*
